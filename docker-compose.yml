@@ -1,0 +1,15 @@
+# No published ports: the shared Caddy (rabb-reverse-proxy) reaches this as novidades-web over the "edge" network.
+services:
+  web:
+    image: caddy:2
+    restart: unless-stopped
+    command: caddy file-server --root /srv --listen :80
+    volumes:
+      - ./public:/srv:ro
+    networks:
+      edge:
+        aliases: [novidades-web]
+
+networks:
+  edge:
+    external: true

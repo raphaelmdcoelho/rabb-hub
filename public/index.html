@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novidades · rabb</title>
+<meta name="description" content="As últimas atualizações dos softwares publicados em rabb.com.br.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236d4aff'/><path d='M16 6l2.6 7.4L26 16l-7.4 2.6L16 26l-2.6-7.4L6 16l7.4-2.6z' fill='white'/></svg>">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f5fb; --card: #ffffff; --text: #1c1a2b; --muted: #625f78; --line: #e5e2f1;
+    --accent: #5a35e8; --accent-soft: #eee9ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0e17; --card: #1a1826; --text: #eeecf8; --muted: #a5a1bd; --line: #2c293e; --accent: #a994ff; --accent-soft: #2a2347; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  .wrap { width: min(760px, 100% - 2.5rem); margin-inline: auto; }
+  header { background: linear-gradient(120deg, #4b23d6, #8b3fd9 55%, #d9468f); color: #fff; padding: 4rem 0 6rem; }
+  header .brand { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; opacity: .85; }
+  h1 { margin: .4rem 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+  header p { margin: 0; max-width: 34rem; opacity: .92; }
+  main { margin-top: -3rem; padding-bottom: 3rem; display: grid; gap: 1.5rem; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.25rem, 4vw, 2rem); box-shadow: 0 12px 32px rgb(30 15 90 / .10); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; font-size: .85rem; color: var(--muted); }
+  .tag { background: var(--accent-soft); color: var(--accent); font-weight: 700; border-radius: 999px; padding: .15rem .75rem; }
+  h2 { margin: .75rem 0 .5rem; font-size: 1.5rem; line-height: 1.25; }
+  .formats { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .75rem; }
+  .formats li { border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; }
+  .formats strong { display: block; color: var(--accent); font-size: 1.15rem; }
+  .button { display: inline-block; margin-top: .5rem; background: #5a35e8; color: #fff; text-decoration: none; font-weight: 600; border-radius: 10px; padding: .65rem 1.2rem; }
+  .button:hover { filter: brightness(1.12); }
+  .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding-bottom: 2rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">rabb.com.br</div>
+    <h1>Novidades</h1>
+    <p>Acompanhe aqui o que mudou nos nossos softwares.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- NOVAS PUBLICAÇÕES: copie um bloco <article>…</article> e cole logo abaixo deste comentário (mais recente primeiro). -->
+
+  <article>
+    <div class="meta"><span class="tag">EShelf</span><time datetime="2026-12-29">29 de dezembro de 2026</time></div>
+    <h2>Exporte suas notas e páginas em PDF, JPEG e PNG</h2>
+    <p>O EShelf ganhou um botão de exportar (a seta para uma bandeja). Ele aparece no sumário de uma nota, exportando todas as folhas, e também em uma página avulsa.</p>
+    <ul class="formats">
+      <li><strong>PDF</strong>Abre a janela de impressão, com uma página por folha. Escolha “Salvar como PDF”.</li>
+      <li><strong>JPEG</strong>Baixa uma imagem por folha. As folhas vazias ficam de fora.</li>
+      <li><strong>PNG</strong>Também baixa uma imagem por folha, sem as vazias.</li>
+    </ul>
+    <a class="button" href="https://eshelf.rabb.com.br">Abrir o EShelf</a>
+  </article>
+</main>
+
+<footer class="wrap">rabb.com.br</footer>
+</body>
+</html>
